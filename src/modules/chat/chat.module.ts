@@ -19,5 +19,6 @@ import { StreamTransformerService } from './services/stream-transformer.service'
         ToolParserService,
         StreamTransformerService,
     ],
+    exports: [ChatService],
 })
 export class ChatModule { }

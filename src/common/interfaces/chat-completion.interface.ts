@@ -42,7 +42,7 @@ export interface ChatCompletionChunk {
     model: string;
     choices: {
         index: number;
-        delta: Partial<ChatMessage>;
+        delta: Partial<ChatMessage> & { content?: string | any[] };
         finish_reason: string | null;
     }[];
 }

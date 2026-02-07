@@ -20,7 +20,7 @@ async function bootstrap() {
         whitelist: true,
     }));
 
-    // Enable CORS for OpenClaw
+    // Enable CORS
     app.enableCors();
 
     await app.listen(port);
